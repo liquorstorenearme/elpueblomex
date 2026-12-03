@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T17:07:28.497Z",
+  "fetched_at": "2026-12-03T17:08:37.208Z",
   "locations": {
     "cardiff-by-the-sea": {
       "placeId": "ChIJ-83jugsN3IARsMJat5-cv6c",
@@ -59,7 +59,7 @@
       "placeId": "ChIJdw-_Zw4L3IAR01-3k7omP04",
       "name": "El Pueblo Mexican Food - Carlsbad",
       "rating": 4.7,
-      "total": 1765,
+      "total": 1766,
       "googleUrl": "https://maps.google.com/?cid=5638267841275191251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -239,7 +239,7 @@
           "authorUrl": "https://www.google.com/maps/contrib/102787796487224175472/reviews",
           "rating": 5,
           "text": "Really good food for the price! Got the fish, carne asada, and adobada tacos. Clean space and nice salsa bar. Cristina, Joshua, and Shelsy helped us out. Service was great!",
-          "relativeTime": "a month ago",
+          "relativeTime": "2 months ago",
           "publishTime": "2026-10-03T18:57:26.979740788Z"
         },
         {
