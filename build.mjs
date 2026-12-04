@@ -908,10 +908,10 @@ ${ticker("ticker--agave")}
   <div class="info-block">
     <h2>Address</h2>
     <address>
-      <a class="info-block__map-link" href="${h(loc.mapsUrl)}" target="_blank" rel="noopener" aria-label="Open ${h(loc.name)} address in Google Maps">
+      <a class="info-block__map-link" href="${h(loc.mapsUrl)}" target="_blank" rel="noopener">
         ${h(loc.address.street)}<br>
         ${h(loc.address.city)}, ${h(loc.address.region)} ${h(loc.address.zip)}
-        <span class="info-block__map-cta" aria-hidden="true">Open in Maps ↗</span>
+        <span class="info-block__map-cta">Open in Maps<span aria-hidden="true"> ↗</span></span>
       </a>
     </address>
   </div>
@@ -2522,14 +2522,18 @@ const legalPages = [
         `${site.brand.name} is committed to making our restaurants, website, and digital services accessible to people of all abilities, including individuals with disabilities. We believe technology should work for everyone, and we continually work to improve the accessibility of elpueblomex.com for our customers, applicants, and partners.`
       ]},
       { h: "Standards we aim to meet", p: [
-        "elpueblomex.com is designed to conform to the World Wide Web Consortium (W3C) Web Content Accessibility Guidelines (WCAG) 2.2, Level AA — the latest published guidelines (October 2023). WCAG 2.2 is backward-compatible with WCAG 2.1 AA, the standard most commonly referenced in U.S. regulations and court decisions, including the Americans with Disabilities Act (ADA) and the U.S. Department of Justice's 2024 Title II rule for state and local government websites.",
-        "We design and build with the broader WCAG principles — Perceivable, Operable, Understandable, and Robust — as guiding goals."
+        "We are actively working to make elpueblomex.com conform to the World Wide Web Consortium (W3C) Web Content Accessibility Guidelines (WCAG) 2.2, Level AA — the latest published guidelines (October 2023). WCAG 2.2 is backward-compatible with WCAG 2.1 AA, the standard most commonly referenced in U.S. regulations and court decisions, including the Americans with Disabilities Act (ADA) and the U.S. Department of Justice's 2024 Title II rule for state and local government websites.",
+        "We design and build with the broader WCAG principles — Perceivable, Operable, Understandable, and Robust — as guiding goals.",
+        "Beyond the WCAG 2.1 requirements, we design for and check the success criteria added in WCAG 2.2, including Focus Not Obscured (2.4.11), Dragging Movements (2.5.7), Target Size (Minimum) of 24 × 24 CSS pixels (2.5.8), Consistent Help (3.2.6), Redundant Entry (3.3.7), and Accessible Authentication (3.3.8)."
+      ]},
+      { h: "Conformance status", p: [
+        "WCAG defines three conformance levels: fully conformant, partially conformant, and non-conformant. elpueblomex.com is partially conformant with WCAG 2.2 Level AA, meaning some parts of the content may not yet fully conform. We are actively working to close those gaps, and we treat any reported barrier as a priority."
       ]},
       { h: "Measures we take", p: [
         "Semantic HTML: we use headings, lists, landmarks, and form labels consistently so assistive technology can interpret page structure.",
         "Keyboard operability: all interactive elements are reachable and operable from a keyboard. Focus styles are visible.",
         "Alternative text: informational images have descriptive alt text; decorative images are hidden from assistive technology.",
-        "Color and contrast: primary text and UI elements meet or exceed WCAG 2.1 AA contrast ratios. Color is never the sole means of conveying information.",
+        "Color and contrast: text and interface elements are designed to meet WCAG 2.2 AA contrast ratios (4.5:1 for normal text, 3:1 for large text and interface components), and links within paragraphs are underlined. Color is never the sole means of conveying information.",
         "Responsive and scalable layout: the site is usable at text-zoom up to 200% and across mobile, tablet, and desktop sizes.",
         "Motion: animated elements (ticker, reveal-on-scroll) are decorative and can be overridden by users who set prefers-reduced-motion in their operating system.",
         "Forms: inputs have visible labels, clear error messages, and logical tab order.",
@@ -2548,6 +2552,8 @@ const legalPages = [
       ]},
       { h: "Ongoing assessment", p: [
         "We routinely review the Site using a combination of automated accessibility checkers (such as axe-core and Lighthouse), manual review by our team, and testing with assistive technology.",
+        "Most recent review: on December 4, 2026 we tested every page of elpueblomex.com against WCAG 2.2 Level AA and corrected the issues we found, including text color contrast, links that relied on color alone, and links whose accessible names did not match their visible text.",
+        "We re-test after significant changes and on a regular schedule, and we track reported barriers until they are resolved.",
         "We aim to include accessibility checks in every significant update to the Site."
       ]},
       { h: "Accessibility at our restaurants", p: [
