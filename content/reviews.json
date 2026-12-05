@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T17:06:19.069Z",
+  "fetched_at": "2026-12-05T17:05:11.999Z",
   "locations": {
     "cardiff-by-the-sea": {
       "placeId": "ChIJ-83jugsN3IARsMJat5-cv6c",
@@ -59,7 +59,7 @@
       "placeId": "ChIJdw-_Zw4L3IAR01-3k7omP04",
       "name": "El Pueblo Mexican Food - Carlsbad",
       "rating": 4.7,
-      "total": 1766,
+      "total": 1768,
       "googleUrl": "https://maps.google.com/?cid=5638267841275191251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -167,7 +167,7 @@
       "placeId": "ChIJ7_uw68EJ3IARHoyxJdxqUyo",
       "name": "El Pueblo Mexican Food & Bar - Del Mar",
       "rating": 4.7,
-      "total": 2540,
+      "total": 2541,
       "googleUrl": "https://maps.google.com/?cid=3049898866417699870&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -234,15 +234,6 @@
           "publishTime": "2026-11-16T04:41:15.654914198Z"
         },
         {
-          "author": "MT",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUnoD3x0dlOSXJVh3tmI2qCuCgTe1k-GWTjYBygCNZMkEoayus=s128-c0x00000000-cc-rp-mo",
-          "authorUrl": "https://www.google.com/maps/contrib/102787796487224175472/reviews",
-          "rating": 5,
-          "text": "Really good food for the price! Got the fish, carne asada, and adobada tacos. Clean space and nice salsa bar. Cristina, Joshua, and Shelsy helped us out. Service was great!",
-          "relativeTime": "2 months ago",
-          "publishTime": "2026-10-03T18:57:26.979740788Z"
-        },
-        {
           "author": "Valerie Palacios",
           "profilePhoto": "https://lh3.googleusercontent.com/a/ACg8ocJC_bSy34VDUgMuxkgzA5ILti6dCkTlpAMkbcOBSFLdme42Ag=s128-c0x00000000-cc-rp-mo-ba3",
           "authorUrl": "https://www.google.com/maps/contrib/117874905268190086173/reviews",
@@ -259,6 +250,15 @@
           "text": "This place was so good!!! This is now one of my favorite Mexican food spots. I just moved out here to San Diego and I enjoyed going to La Jolla beach and then here for dinner. I ordered the Carne Asada Fries and they were a 10/10. They were amazing and mouth watering. Excellent customer service and nice atmosphere. I would personally like to thank whoever made my fries and let them know how well they did.",
           "relativeTime": "2 months ago",
           "publishTime": "2026-09-29T03:13:47.911923065Z"
+        },
+        {
+          "author": "MT",
+          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUnoD3x0dlOSXJVh3tmI2qCuCgTe1k-GWTjYBygCNZMkEoayus=s128-c0x00000000-cc-rp-mo",
+          "authorUrl": "https://www.google.com/maps/contrib/102787796487224175472/reviews",
+          "rating": 5,
+          "text": "Really good food for the price! Got the fish, carne asada, and adobada tacos. Clean space and nice salsa bar. Cristina, Joshua, and Shelsy helped us out. Service was great!",
+          "relativeTime": "2 months ago",
+          "publishTime": "2026-10-03T18:57:26.979740788Z"
         },
         {
           "author": "Jezabel Sanchez",
