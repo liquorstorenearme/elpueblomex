@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-06T17:05:11.682Z",
+  "fetched_at": "2026-12-07T17:06:38.995Z",
   "locations": {
     "cardiff-by-the-sea": {
       "placeId": "ChIJ-83jugsN3IARsMJat5-cv6c",
       "name": "El Pueblo Mexican Food - Cardiff",
       "rating": 4.7,
-      "total": 2054,
+      "total": 2058,
       "googleUrl": "https://maps.google.com/?cid=12087552134675612336&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -32,7 +32,7 @@
           "authorUrl": "https://www.google.com/maps/contrib/105917116599835369951/reviews",
           "rating": 5,
           "text": "If you’re driving on I-5, do yourself a favor and stop at El Pueblo Mexican Food on Birmingham Drive (Exit 40). The food is always fresh, the service is fast, and the prices are great.\n\nThe famous fish tacos are absolutely incredible—crispy, flavorful, and easily some of the best I’ve ever had. They’re loaded with fresh cabbage, pico de gallo, and a delicious chipotle sauce that makes every bite perfect. I can see why they’re so popular!\n\nWhether you’re passing through or live nearby, this place is definitely worth a stop. I’ll be coming back every time I’m in the area! 🌮🙌",
-          "relativeTime": "3 months ago",
+          "relativeTime": "4 months ago",
           "publishTime": "2026-08-09T14:06:34.826225754Z"
         },
         {
@@ -59,7 +59,7 @@
       "placeId": "ChIJdw-_Zw4L3IAR01-3k7omP04",
       "name": "El Pueblo Mexican Food - Carlsbad",
       "rating": 4.7,
-      "total": 1769,
+      "total": 1770,
       "googleUrl": "https://maps.google.com/?cid=5638267841275191251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -167,7 +167,7 @@
       "placeId": "ChIJ7_uw68EJ3IARHoyxJdxqUyo",
       "name": "El Pueblo Mexican Food & Bar - Del Mar",
       "rating": 4.7,
-      "total": 2543,
+      "total": 2545,
       "googleUrl": "https://maps.google.com/?cid=3049898866417699870&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -221,7 +221,7 @@
       "placeId": "ChIJGXfa1uAD3IARNzoEUqHtNNU",
       "name": "El Pueblo Mexican Food - La Jolla",
       "rating": 4.9,
-      "total": 1964,
+      "total": 1965,
       "googleUrl": "https://maps.google.com/?cid=15363165505989130807&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -230,7 +230,7 @@
           "authorUrl": "https://www.google.com/maps/contrib/100652829309988026245/reviews",
           "rating": 5,
           "text": "Quick service, amazing food and chill atmosphere. Not to mention it’s across the bus stop and the $5drinks and affordable/fire fish tacos. 10/10 will come back. Honorable mention- the hot sauce bar 🔥🤘. Thank you.",
-          "relativeTime": "2 weeks ago",
+          "relativeTime": "3 weeks ago",
           "publishTime": "2026-11-16T04:41:15.654914198Z"
         },
         {
