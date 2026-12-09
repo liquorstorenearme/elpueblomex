@@ -1,22 +1,13 @@
 {
-  "fetched_at": "2026-12-08T17:06:21.796Z",
+  "fetched_at": "2026-12-09T17:06:39.016Z",
   "locations": {
     "cardiff-by-the-sea": {
       "placeId": "ChIJ-83jugsN3IARsMJat5-cv6c",
       "name": "El Pueblo Mexican Food - Cardiff",
       "rating": 4.7,
-      "total": 2060,
+      "total": 2061,
       "googleUrl": "https://maps.google.com/?cid=12087552134675612336&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
-        {
-          "author": "F Erdogan",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVL5S5m9iuwqUNj35VsQ5sCo77fNdXP_4akOUrMGM8Q_Idzs9mn=s128-c0x00000000-cc-rp-mo-ba4",
-          "authorUrl": "https://www.google.com/maps/contrib/111805529318095427104/reviews",
-          "rating": 5,
-          "text": "The food is delicious. There are about 5–6 tables inside and roughly 10 outside, so it feels spacious. It's located right off the freeway exit and inside a gas station. Since there aren't many restaurants around, it usually gets busy during mealtimes, and you'll have to wait quite a while for your order. If you don't want to wait, I'd recommend ordering online.",
-          "relativeTime": "3 months ago",
-          "publishTime": "2026-09-04T19:26:36.102317562Z"
-        },
         {
           "author": "Sergey Shepelev",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVgT6ijL6ZcN_OCxe1DIXny4FbHzqtK66CAXBDESoB1ivbcciOM=s128-c0x00000000-cc-rp-mo-ba3",
@@ -45,6 +36,15 @@
           "publishTime": "2026-06-17T02:18:40.600074380Z"
         },
         {
+          "author": "F Erdogan",
+          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVL5S5m9iuwqUNj35VsQ5sCo77fNdXP_4akOUrMGM8Q_Idzs9mn=s128-c0x00000000-cc-rp-mo-ba4",
+          "authorUrl": "https://www.google.com/maps/contrib/111805529318095427104/reviews",
+          "rating": 5,
+          "text": "The food is delicious. There are about 5–6 tables inside and roughly 10 outside, so it feels spacious. It's located right off the freeway exit and inside a gas station. Since there aren't many restaurants around, it usually gets busy during mealtimes, and you'll have to wait quite a while for your order. If you don't want to wait, I'd recommend ordering online.",
+          "relativeTime": "3 months ago",
+          "publishTime": "2026-09-04T19:26:36.102317562Z"
+        },
+        {
           "author": "Erin Kelley",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjV9p9l1fGLWkFUfvQjDoCM22eMrOBLKkH5zxxH6NJE1c0pXfgNb=s128-c0x00000000-cc-rp-mo-ba6",
           "authorUrl": "https://www.google.com/maps/contrib/116888271504189073402/reviews",
@@ -59,7 +59,7 @@
       "placeId": "ChIJdw-_Zw4L3IAR01-3k7omP04",
       "name": "El Pueblo Mexican Food - Carlsbad",
       "rating": 4.7,
-      "total": 1770,
+      "total": 1769,
       "googleUrl": "https://maps.google.com/?cid=5638267841275191251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -81,15 +81,6 @@
           "publishTime": "2026-05-23T22:06:28.121766443Z"
         },
         {
-          "author": "Nekaiya Wilson",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjWBY0BYxEcNgrlRvApvL7U_6De-9MbGrRypXuoalzJYjXq7WIA=s128-c0x00000000-cc-rp-mo",
-          "authorUrl": "https://www.google.com/maps/contrib/112016656685798284613/reviews",
-          "rating": 5,
-          "text": "El Pueblo is truly a gem! The prices are amazing, the customer service is always warm and welcoming, and the food comes out incredibly fast. You really can’t beat the turnaround time or the value. Misael and J are both so kind, professional, and attentive—they make the experience even better every time we visit!",
-          "relativeTime": "6 months ago",
-          "publishTime": "2026-05-24T02:04:39.886713389Z"
-        },
-        {
           "author": "Valanka Fernandes",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjXc0XPTEFxxO1IDw8vIAdBIOIfJ0e6POolC7tQXVsaWRgP7f4KOJg=s128-c0x00000000-cc-rp-mo-ba5",
           "authorUrl": "https://www.google.com/maps/contrib/117690145330446984255/reviews",
@@ -99,13 +90,22 @@
           "publishTime": "2026-10-23T21:49:40.859293993Z"
         },
         {
-          "author": "AmberNikole",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVgkHiyi9W-de_bxClUn_Hw4pZEVPVOPRurvx3qmRmahXxZcWLMww=s128-c0x00000000-cc-rp-mo",
-          "authorUrl": "https://www.google.com/maps/contrib/110932969595321360240/reviews",
+          "author": "Nekaiya Wilson",
+          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjWBY0BYxEcNgrlRvApvL7U_6De-9MbGrRypXuoalzJYjXq7WIA=s128-c0x00000000-cc-rp-mo",
+          "authorUrl": "https://www.google.com/maps/contrib/112016656685798284613/reviews",
           "rating": 5,
-          "text": "Vanessa greated us upon arrival and was very polite and attentive. While we waited for or food ceaser came from the back and was quite entertaining while helping us learn about the they're favorite dishes. And elise really put her soul into the food it was great!!! While we got the carne asada fries that were great along with they're taco. The heyre service was amazing",
-          "relativeTime": "2 months ago",
-          "publishTime": "2026-10-03T06:43:58.697498747Z"
+          "text": "El Pueblo is truly a gem! The prices are amazing, the customer service is always warm and welcoming, and the food comes out incredibly fast. You really can’t beat the turnaround time or the value. Misael and J are both so kind, professional, and attentive—they make the experience even better every time we visit!",
+          "relativeTime": "6 months ago",
+          "publishTime": "2026-05-24T02:04:39.886713389Z"
+        },
+        {
+          "author": "George Gallegos",
+          "profilePhoto": "https://lh3.googleusercontent.com/a/ACg8ocLzm9MdnMvzNwhHaE1cbMisB4Rjl3UHRw8kl1631XJjQpuXyA=s128-c0x00000000-cc-rp-mo",
+          "authorUrl": "https://www.google.com/maps/contrib/102022234295402322754/reviews",
+          "rating": 5,
+          "text": "Love this place. Always great service. Fish tacos are a must!  Vanessa is a great server. I just continue to come to this place! Today I had the fish tacos and carne asada fried - fantastic!!! And Julio, the cook makes great food.",
+          "relativeTime": "3 weeks ago",
+          "publishTime": "2026-11-13T03:56:40.651280650Z"
         }
       ]
     },
@@ -113,9 +113,18 @@
       "placeId": "ChIJp_33wbgJ3IARqR-3nQO0Jng",
       "name": "El Pueblo Mexican Food & Bar - Carmel Valley",
       "rating": 4.8,
-      "total": 1550,
+      "total": 1551,
       "googleUrl": "https://maps.google.com/?cid=8657805261290282921&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
+        {
+          "author": "Kelly Darwin",
+          "profilePhoto": "https://lh3.googleusercontent.com/a/ACg8ocJhbXlMhBGFWiOUTCvQ8IesPDEZMO3LMLxl0w7mH3aFtyJFjwA=s128-c0x00000000-cc-rp-mo-ba5",
+          "authorUrl": "https://www.google.com/maps/contrib/102860087087515619828/reviews",
+          "rating": 5,
+          "text": "Great food, service and location! Ordering was super easy, the bar had a great selection and beverages and the food was delicious! Portions were huge and everything was super tasty.",
+          "relativeTime": "a week ago",
+          "publishTime": "2026-12-01T03:18:26.567169636Z"
+        },
         {
           "author": "Jeanette Cheevers",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjWmYlQsG_-z_Cbvw3NRhdS6h--vQgDN9cRNQBWb9nBuWlhyVzmVuw=s128-c0x00000000-cc-rp-mo-ba3",
@@ -151,15 +160,6 @@
           "text": "Westernized Mexican food, not so authentic. I’ve had much better Mexican cuisine in SD. Not recommending this restaurant if you are in search of real Mexican food. The bar and the outdoor seating area were the highlights.",
           "relativeTime": "3 months ago",
           "publishTime": "2026-08-22T06:41:44.003543717Z"
-        },
-        {
-          "author": "Amol Birje",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjXPNhNQf128rLQz7yudi7yUVGRK5O0F9hgsEB4eyu9EdILlyWog=s128-c0x00000000-cc-rp-mo-ba4",
-          "authorUrl": "https://www.google.com/maps/contrib/114028244093500504804/reviews",
-          "rating": 5,
-          "text": "El Pueblo Mexican Food & Bar in Carmel Valley was outstanding! The food was fresh, flavorful, and authentic, with something on the menu for everyone. The fish tacos and margaritas were especially delicious. The service was friendly, attentive, and made us feel right at home. The atmosphere was lively yet relaxed—perfect for a family dinner, date night, or catching up with friends. We’ll definitely be coming back. Highly recommend this local gem!",
-          "relativeTime": "5 months ago",
-          "publishTime": "2026-06-12T04:46:50.019860150Z"
         }
       ]
     },
@@ -185,7 +185,7 @@
           "authorUrl": "https://www.google.com/maps/contrib/114719319375199364927/reviews",
           "rating": 5,
           "text": "I moved from CA years ago & have been craving an amazing authentic bean & cheese burrito & this hit the spot!! 🌯💖✨ They have the perfectttt authentic thin freshly made flour tortillas, exactly what I wanted!! We got the veggie supreme nachos & bean & cheese burrito 🌯  The chips in the nachos were super good!! Highly recommend!! Thank you!",
-          "relativeTime": "in the last week",
+          "relativeTime": "a week ago",
           "publishTime": "2026-12-01T21:48:17.709223964Z"
         },
         {
