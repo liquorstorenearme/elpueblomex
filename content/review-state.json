@@ -32119,6 +32119,31 @@
       "at": "2026-12-09T16:12:54.419Z",
       "location": "carmel-valley",
       "stars": 5
+    },
+    "AbFvOqmegbE-T1m5wVzWrVTKrXvzIWnCH-QXw_0o-zjAQK9o0Wst8TyTVO81rby-lvwee1hylRbk": {
+      "at": "2026-12-10T16:11:16.831Z",
+      "location": "carlsbad",
+      "stars": 5
+    },
+    "AbFvOqkpoT_HIhq0M1YIW6gh9gEs9QitVeVCdaMvtkranWbspwEm1ybSv1kWdMuUkdjTaHWTxDVtSw": {
+      "at": "2026-12-10T16:11:19.659Z",
+      "location": "carlsbad",
+      "stars": 5
+    },
+    "AbFvOqmEel9qImhAgsIC0Hh9ErxZZtl5mYDVABlnjz0sk36QLgvKboqXbGr2tN2PElPq71lEr1x4": {
+      "at": "2026-12-10T16:11:23.856Z",
+      "location": "carlsbad",
+      "stars": 5
+    },
+    "AbFvOqlGW5FKDWaFhIGUg-AMJil3fvzHREPAfBQrqADR9s0HHgocwetjYIVbXWu5xsdfchbD-4Na": {
+      "at": "2026-12-10T16:12:29.878Z",
+      "location": "la-jolla",
+      "stars": 4
+    },
+    "AbFvOqkBXQph9NjLupiHwKbeUyExV8l_yIbFUq8wd3KCNPDesyWjSomrr554rJb_ba5LstL7ArdUJw": {
+      "at": "2026-12-10T16:12:32.857Z",
+      "location": "la-jolla",
+      "stars": 4
     }
   },
   "notified": {
@@ -32146,15 +32171,16 @@
     "AbFvOqk0cW9AuMxm0PDsJAbmH8dV1hpKaMT4AbFySJwsiYjFiCKyesrJ0UWXyU6bBoGPcyWznRDl": "2026-10-18T18:31:55.632Z",
     "AbFvOqma-026C080qeHbSXWcic-LzlgWYj95XjqBGMifyE20DPa-Vb7GIGQ6OGbFOAG-Dm3TJ0Lfqw": "2026-11-04T16:14:39.840Z",
     "AbFvOqkp-j_xQMYPCFW10dI0HairKk8qTkh3qyNYswPM4_P6pP1TMwmqt_objS7elB7yUTZTFc4WsQ": "2026-11-14T16:12:26.145Z",
-    "AbFvOqn-UOh8pdF7QPkdR8jKHwVmeGk1f6tyQ5YptKTl-LJovWXfTO-hu4w-cVSsmaPM4-qHs9eW0Q": "2026-11-22T16:09:56.403Z"
+    "AbFvOqn-UOh8pdF7QPkdR8jKHwVmeGk1f6tyQ5YptKTl-LJovWXfTO-hu4w-cVSsmaPM4-qHs9eW0Q": "2026-11-22T16:09:56.403Z",
+    "AbFvOqlKxBv7zofjZnCOv0CNyOictCqbNCA4fSkAMM8LtPLrf2Tkm0Y89e1_6yY9BQfsQpMfHRlT": "2026-12-10T16:12:34.427Z"
   },
-  "lastRun": "2026-12-09T16:13:12.028Z",
+  "lastRun": "2026-12-10T16:12:34.428Z",
   "suggest": {
     "carlsbad": {
       "recentDishes": [
-        "the rolled tacos",
         "the carne asada fries",
-        "a breakfast burrito (we serve them all day)"
+        "a breakfast burrito (we serve them all day)",
+        "the carne asada burrito"
       ]
     },
     "del-mar": {
@@ -32173,17 +32199,14 @@
     },
     "la-jolla": {
       "recentDishes": [
-        "the carne asada burrito",
         "the shrimp tacos",
-        "chips and guacamole"
+        "chips and guacamole",
+        "the fish tacos"
       ]
     }
   },
   "recent": {
     "carlsbad": [
-      "Glad the fish tacos delivered on both taste and value, Dre! Our Carlsbad crew appreciates you giving a shoutout to the service too. Hope to see you back for another round soon!",
-      "Thanks for the five stars, Clayton! Next time you're in Carlsbad, swing by the salsa bar and try a few of our house favorites to go with your meal.",
-      "Jae Jun, glad dining in worked out so well for you! The tacos really are a great value, and it's nice to hear the rest of the menu and the service matched up just as well. Hope to see you again soon at our Carlsbad spot.",
       "Mira, so happy the quesadillas hit the spot! Our Carlsbad crew works hard to keep things moving fast without cutting corners, so it's great to hear both the speed and service stood out. Thanks for the kind words, hope to see you again soon!",
       "That quesadilla love makes our day, Madelynne! It's one of those simple orders that never disappoints, and we're glad it won you over. See you again soon at El Pueblo Carlsbad!",
       "Nilofer, that means a lot! Luis will be happy to hear he made the visit even better alongside our famous fish tacos. Thanks for the shoutout, see you again soon at the Carlsbad team's place!",
@@ -32192,7 +32215,10 @@
       "Ha, love this Roberto! Our famous fish tacos are worth every penny, and we're glad they never let you down. Next time you're in Carlsbad, the crew will be ready to keep that streak going.",
       "Thanks for the five stars, Marcus! Glad you enjoyed your visit to our Carlsbad spot. Next time, try a breakfast burrito, they hit the spot any time of day.",
       "Appreciate the five stars, Joe! Our Carlsbad crew will be glad to hear it. Hope to see you back in soon for another round.",
-      "So glad the grandkids are coming along for taco time, Melissa! Good food at a fair price is what we're going for at El Pueblo Carlsbad, especially for family visits. See you all again soon!"
+      "So glad the grandkids are coming along for taco time, Melissa! Good food at a fair price is what we're going for at El Pueblo Carlsbad, especially for family visits. See you all again soon!",
+      "Five stars means a lot to us, thanks for taking the time! Hope to see you again soon at the Carlsbad location.",
+      "Glad that burrito hit the mark, Brandon! We load it up fresh every morning, and it's served all day if you're craving it for lunch or dinner too. Next time you're in Carlsbad, swing by again and let us know what you think of the rest of the menu.",
+      "Glad you found good value and a clean space at our Carlsbad location! If you haven't tried it yet, the carne asada burrito is worth adding to your next order. Thanks for the five stars!"
     ],
     "del-mar": [
       "Glad the carne asada burrito hit the spot, Michael! Safe travels back to Long Beach, and hope you swing by our Del Mar spot again whenever you're passing through San Diego.",
@@ -32223,8 +32249,6 @@
       "Maile taking great care of you really made the visit, glad to hear it! We'll pass along the compliment to her at the Carmel Valley location. Thanks for the kind words and the five stars!"
     ],
     "la-jolla": [
-      "Glad to hear La Jolla's been treating you to our famous fish tacos! Christine will be happy to know she made your visit a good one. Welcome to the neighborhood, and hope to see you back at the La Jolla team again soon.",
-      "Luis, we'll be sure to pass that shoutout along to Nony, she'll be glad to hear it made your visit better. Good food and good service is exactly what we aim for at our La Jolla spot. Next time you stop by, give the carne asada burrito a try.",
       "Michelle, so glad you enjoyed the food and noticed how clean we keep things! Our fish tacos tend to win people over fast, and it's great value for what you get. Next time you're in La Jolla, come say hi again.",
       "Ian, glad you had such a great visit with us! It's always nice to hear the food and service both hit the mark. Come back and see us here in La Jolla again soon.",
       "Madison, it's great to hear the food came out quickly and that Nony took such good care of you! We work hard to keep quality high without the wait at our La Jolla location. Thanks for the kind words, hope to see you again soon.",
@@ -32234,40 +32258,42 @@
       "Nony really does make visits special, and we're glad it showed! Thanks for sharing this about El Pueblo La Jolla, Samirah. Hope to see you back again soon.",
       "That carne asada quesadilla with guacamole is a great pick, and we're glad it hit the spot! Our La Jolla crew takes a lot of pride in making guests feel welcome, so hearing the manager stood out means a lot. Thanks so much for the kind words, Daniela — hope to see you back soon.",
       "Glad the fish taco won you over, Larry! It's a small bite that packs a lot of flavor, and we're happy the crew's friendliness sealed the deal too. Next time you're in La Jolla, come hungry for more.",
-      "That excitement means a lot, Zak! We're getting things ready here in La Jolla and can't wait to welcome you in once the doors open. Swing by soon and get your first taste in person."
+      "That excitement means a lot, Zak! We're getting things ready here in La Jolla and can't wait to welcome you in once the doors open. Swing by soon and get your first taste in person.",
+      "Glad to hear it, especially from a neighbor right on Pearl St! Getting your order right every time is something our crew at El Pueblo La Jolla takes seriously, and it's great that the value stood out too. Thanks for the four stars, hope to see you back soon.",
+      "Good to hear, Michael! Our carne asada gets grilled fresh and it's nice to know it's hitting the mark. Next time you stop by the La Jolla location, give our famous fish tacos a try too — they're the dish most folks come back for."
     ]
   },
   "locPhrase": {
     "carlsbad": {
       "recent": [
-        7,
-        0,
-        4,
-        2
+        6,
+        5,
+        1,
+        4
       ]
     },
     "del-mar": {
       "recent": [
-        0,
         5,
         4,
-        2
+        2,
+        7
       ]
     },
     "la-jolla": {
       "recent": [
-        4,
-        7,
         5,
-        0
+        0,
+        2,
+        6
       ]
     },
     "carmel-valley": {
       "recent": [
-        2,
         0,
         7,
-        3
+        3,
+        6
       ]
     }
   }
