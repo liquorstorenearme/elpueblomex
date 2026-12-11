@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-10T17:07:13.626Z",
+  "fetched_at": "2026-12-11T17:07:17.972Z",
   "locations": {
     "cardiff-by-the-sea": {
       "placeId": "ChIJ-83jugsN3IARsMJat5-cv6c",
       "name": "El Pueblo Mexican Food - Cardiff",
       "rating": 4.7,
-      "total": 2062,
+      "total": 2065,
       "googleUrl": "https://maps.google.com/?cid=12087552134675612336&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -59,7 +59,7 @@
       "placeId": "ChIJdw-_Zw4L3IAR01-3k7omP04",
       "name": "El Pueblo Mexican Food - Carlsbad",
       "rating": 4.7,
-      "total": 1773,
+      "total": 1774,
       "googleUrl": "https://maps.google.com/?cid=5638267841275191251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -104,7 +104,7 @@
           "authorUrl": "https://www.google.com/maps/contrib/102022234295402322754/reviews",
           "rating": 5,
           "text": "Love this place. Always great service. Fish tacos are a must!  Vanessa is a great server. I just continue to come to this place! Today I had the fish tacos and carne asada fried - fantastic!!! And Julio, the cook makes great food.",
-          "relativeTime": "3 weeks ago",
+          "relativeTime": "4 weeks ago",
           "publishTime": "2026-11-13T03:56:40.651280650Z"
         }
       ]
@@ -113,7 +113,7 @@
       "placeId": "ChIJp_33wbgJ3IARqR-3nQO0Jng",
       "name": "El Pueblo Mexican Food & Bar - Carmel Valley",
       "rating": 4.8,
-      "total": 1552,
+      "total": 1553,
       "googleUrl": "https://maps.google.com/?cid=8657805261290282921&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -144,15 +144,6 @@
           "publishTime": "2026-05-31T05:08:59.309485811Z"
         },
         {
-          "author": "Waleed Sharaf",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUeburP8R_w4HUu7UhEDX4v2XbpEWpBTnFD9qi5EbeZPB53HGOCaw=s128-c0x00000000-cc-rp-mo-ba4",
-          "authorUrl": "https://www.google.com/maps/contrib/104824225708523745604/reviews",
-          "rating": 4,
-          "text": "Stopped by for lunch round 2pm and it was about 1/3 full.  Ordered food on the stand-alone kiosk and customized the order with extra protein and sauces.  Food came out in about 15min, but I couldn't see all the add-ons we paid for, which was odd.  The food was not as hot as I would've expected if it was just made fresh.  The flavor and presentation was good and the atmosphere is very casual and mainly focused on the huge bar in the middle of the restaurant. I recommend this place, but probably not get any add-ons next time and insist that the food comes out \"very hot\"!",
-          "relativeTime": "6 months ago",
-          "publishTime": "2026-06-13T01:40:59.851983316Z"
-        },
-        {
           "author": "sholeh ja",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjWu9Cnyx5eT2GVzKShN9t-QR2u-BK3aUOVGAPMQrDrbrh3Njotz=s128-c0x00000000-cc-rp-mo-ba6",
           "authorUrl": "https://www.google.com/maps/contrib/116690250271826454453/reviews",
@@ -160,6 +151,15 @@
           "text": "Westernized Mexican food, not so authentic. I’ve had much better Mexican cuisine in SD. Not recommending this restaurant if you are in search of real Mexican food. The bar and the outdoor seating area were the highlights.",
           "relativeTime": "3 months ago",
           "publishTime": "2026-08-22T06:41:44.003543717Z"
+        },
+        {
+          "author": "Wandering in Paradise",
+          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUSLRkcVKfn8mGP8HPJKIma5T3q5jdsoxt7AmvtkP6bVJnf5lw=s128-c0x00000000-cc-rp-mo-ba7",
+          "authorUrl": "https://www.google.com/maps/contrib/111783851478055734391/reviews",
+          "rating": 5,
+          "text": "Tasty Mexican food at El Pueblo in Carmel Valley! We enjoyed the fish burrito, beef enchilada, kids quesadilla, and house margarita. Fun environment with plenty of indoor and outdoor dog friendly seating. Order at the counter and servers bring it out to you pretty quickly. Lots of sports on TVs. Recommend!",
+          "relativeTime": "3 months ago",
+          "publishTime": "2026-09-08T03:23:42.414279771Z"
         }
       ]
     },
@@ -167,7 +167,7 @@
       "placeId": "ChIJ7_uw68EJ3IARHoyxJdxqUyo",
       "name": "El Pueblo Mexican Food & Bar - Del Mar",
       "rating": 4.7,
-      "total": 2549,
+      "total": 2550,
       "googleUrl": "https://maps.google.com/?cid=3049898866417699870&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -198,15 +198,6 @@
           "publishTime": "2026-07-27T07:50:19.903480799Z"
         },
         {
-          "author": "Chelsea Mills",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjX3TrHzvhBfvQ9dhdPJockpzGTbjkcrm6W9t9jH6PJUQ2ks8yJJIg=s128-c0x00000000-cc-rp-mo-ba4",
-          "authorUrl": "https://www.google.com/maps/contrib/101237116912122063643/reviews",
-          "rating": 5,
-          "text": "Had an incredible experience at El Pueblo Mexican Food & Bar in Del Mar! Sitting at the bar was the highlight – the bartender, Joe, was hands down the most attentive, skilled, & genuinely kind bartender I’ve had. Watching him masterfully craft each drink was a treat. I ordered the Paloma, which was not only delicious but (as you can see here) photograph-worthy. They also have a fantastic selection of top-shelf liquors. I got the chips & guacamole/salsa combo to snack on, & everything was fresh and flavorful. (Shhhh.. the quality here far exceeds the price!)\n\nHighly recommend stopping in – and definitely try to catch one of Joe’s shifts for an exceptional experience!",
-          "relativeTime": "3 months ago",
-          "publishTime": "2026-08-31T02:14:44.681037531Z"
-        },
-        {
           "author": "Ana Fernandez",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjXWZ0ahvPCPoNQI0Ca0pp4VfWke2I1HjLvUt-kGg2sVaRwxr35y=s128-c0x00000000-cc-rp-mo-ba2",
           "authorUrl": "https://www.google.com/maps/contrib/100657211732439835516/reviews",
@@ -214,6 +205,15 @@
           "text": "Cool spot! Cool locals! I ordered a torta de carnitas (should’ve order what the local said; fish tacos). Pinche torta looked great but when I took a piece of the carnitas out estavan mas frias que mis nalgas. Totally ruined the vibes. Carnitas should NOT be cold or crunchyx they are not chicharones. Needs to be hot and juicy and tender. Once I brought it up to the server he took the torta BACK and prob threw it on the grill instead of warming the up so it came back smelling like burnt carnitas. 0/10 on the food. The locals tried to convinced me to come back and try the fish tacos… maybe next time… for sure no carnitas tho $15 to the trash. Still sad about this tbh. Todo lo demas was good.",
           "relativeTime": "2 months ago",
           "publishTime": "2026-10-03T13:23:22.373416433Z"
+        },
+        {
+          "author": "גלדיס חלבלי",
+          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVkWkgwYDSA-oQHM2RHWhCjEx-m0fCA5kqx1_r14nka0-LKbgT7uQ=s128-c0x00000000-cc-rp-mo-ba3",
+          "authorUrl": "https://www.google.com/maps/contrib/116827617851935463637/reviews",
+          "rating": 2,
+          "text": "We were a little disappointed, especially considering the high Google rating. The food was pretty average overall and lacked seasoning and flavor. The meat wasn’t particularly good, and the chips and salsa were also underwhelming.\n\nThe atmosphere was nice and the service was fine, but for almost $40 per person, we expected better quality and more flavorful food.\n\nUnfortunately, it just didn’t live up to our expectations and probably isn’t a place we would return to.",
+          "relativeTime": "2 months ago",
+          "publishTime": "2026-09-25T05:11:51.128702898Z"
         }
       ]
     },
@@ -221,7 +221,7 @@
       "placeId": "ChIJGXfa1uAD3IARNzoEUqHtNNU",
       "name": "El Pueblo Mexican Food - La Jolla",
       "rating": 4.9,
-      "total": 1967,
+      "total": 1969,
       "googleUrl": "https://maps.google.com/?cid=15363165505989130807&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
