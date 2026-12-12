@@ -32144,6 +32144,11 @@
       "at": "2026-12-10T16:12:32.857Z",
       "location": "la-jolla",
       "stars": 4
+    },
+    "AbFvOqkINAlk0XIYz4uYVOgo-fgj2htlFf0LMOzlrrZ9gqSrnyB8eLchmmSeI0UBjYiwKqNgHXIQYQ": {
+      "at": "2026-12-12T16:11:09.350Z",
+      "location": "del-mar",
+      "stars": 5
     }
   },
   "notified": {
@@ -32174,7 +32179,7 @@
     "AbFvOqn-UOh8pdF7QPkdR8jKHwVmeGk1f6tyQ5YptKTl-LJovWXfTO-hu4w-cVSsmaPM4-qHs9eW0Q": "2026-11-22T16:09:56.403Z",
     "AbFvOqlKxBv7zofjZnCOv0CNyOictCqbNCA4fSkAMM8LtPLrf2Tkm0Y89e1_6yY9BQfsQpMfHRlT": "2026-12-10T16:12:34.427Z"
   },
-  "lastRun": "2026-12-10T16:12:34.428Z",
+  "lastRun": "2026-12-12T16:11:47.097Z",
   "suggest": {
     "carlsbad": {
       "recentDishes": [
@@ -32221,7 +32226,6 @@
       "Glad you found good value and a clean space at our Carlsbad location! If you haven't tried it yet, the carne asada burrito is worth adding to your next order. Thanks for the five stars!"
     ],
     "del-mar": [
-      "Glad the carne asada burrito hit the spot, Michael! Safe travels back to Long Beach, and hope you swing by our Del Mar spot again whenever you're passing through San Diego.",
       "Sorry to hear your order didn't come together the way it should have, Joanne. This isn't the experience we want anyone leaving Del Mar with, and we'd like to look into it further. Please reach out to us directly when you have a moment so we can make this right.",
       "Brandon, glad you got to try our famous fish tacos along with the rest of the lineup — sounds like you covered a lot of ground! The bar area with the TVs is a great spot to settle in, and we're happy the whole meal lived up to the hype at the Del Mar location. Hope to see you back again soon.",
       "Glad you're loving the tacos, Emilia! Great value is something we work hard to keep up at El Pueblo Del Mar, right along with the quality. Hope to see you back soon for another round.",
@@ -32232,7 +32236,8 @@
       "Five stars means a lot to us! Thanks for taking the time to rate the Del Mar team, and we hope to see you back soon.",
       "Five stars — thanks so much for the support! Next time you're here in Del Mar, try pairing your meal with a margarita from the full bar. Hope to see you again soon!",
       "Joe takes great care of folks at the bar, glad he made your visit! Fish tacos and margs is a combo that never misses, and it's great value for what you get. Next time you're in Del Mar, we'll have Joe ready to pour again.",
-      "Thanks for the five stars, Blanca! Glad you had a great visit at El Pueblo Del Mar, and we hope to see you again soon."
+      "Thanks for the five stars, Blanca! Glad you had a great visit at El Pueblo Del Mar, and we hope to see you again soon.",
+      "So glad the vibe and service matched up with the fish tacos, Diego! That combination is what we aim for at our Del Mar location every day. Thanks for the kind words and we hope to see you again soon!"
     ],
     "carmel-valley": [
       "Glad the food hit the mark, Christian! Conner will be happy to hear that shoutout from the team here at our San Diego spot. Next time, give the california burrito a shot alongside your usual order.",
@@ -32274,10 +32279,10 @@
     },
     "del-mar": {
       "recent": [
-        5,
-        4,
         2,
-        7
+        7,
+        1,
+        5
       ]
     },
     "la-jolla": {
