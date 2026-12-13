@@ -32149,6 +32149,16 @@
       "at": "2026-12-12T16:11:09.350Z",
       "location": "del-mar",
       "stars": 5
+    },
+    "AbFvOqlcZCSIuCMKTe_q7awvBfutsrkBDd96R_vqHowrwSlRWY4A5QLc5xHRg0DzsOqU99iTSZ7S": {
+      "at": "2026-12-13T16:10:33.727Z",
+      "location": "carlsbad",
+      "stars": 5
+    },
+    "AbFvOqkhhpC5k90rqnqL7Jsfcl3LDyMD6O_QPcoUd8AHyj-OzkD9yUkCJoxmGlntswWtGTWbvkIKKw": {
+      "at": "2026-12-13T16:10:35.935Z",
+      "location": "carlsbad",
+      "stars": 5
     }
   },
   "notified": {
@@ -32179,7 +32189,7 @@
     "AbFvOqn-UOh8pdF7QPkdR8jKHwVmeGk1f6tyQ5YptKTl-LJovWXfTO-hu4w-cVSsmaPM4-qHs9eW0Q": "2026-11-22T16:09:56.403Z",
     "AbFvOqlKxBv7zofjZnCOv0CNyOictCqbNCA4fSkAMM8LtPLrf2Tkm0Y89e1_6yY9BQfsQpMfHRlT": "2026-12-10T16:12:34.427Z"
   },
-  "lastRun": "2026-12-12T16:11:47.097Z",
+  "lastRun": "2026-12-13T16:11:29.616Z",
   "suggest": {
     "carlsbad": {
       "recentDishes": [
@@ -32212,8 +32222,6 @@
   },
   "recent": {
     "carlsbad": [
-      "Mira, so happy the quesadillas hit the spot! Our Carlsbad crew works hard to keep things moving fast without cutting corners, so it's great to hear both the speed and service stood out. Thanks for the kind words, hope to see you again soon!",
-      "That quesadilla love makes our day, Madelynne! It's one of those simple orders that never disappoints, and we're glad it won you over. See you again soon at El Pueblo Carlsbad!",
       "Nilofer, that means a lot! Luis will be happy to hear he made the visit even better alongside our famous fish tacos. Thanks for the shoutout, see you again soon at the Carlsbad team's place!",
       "Gabe, appreciate the five stars! Glad you had a great experience at the Carlsbad location, hope to see you back again soon.",
       "Thanks for the five stars, Ryan! Glad you had a great visit at our Carlsbad location. Next time, give the carne asada fries a shot if you're looking for something to try.",
@@ -32223,7 +32231,9 @@
       "So glad the grandkids are coming along for taco time, Melissa! Good food at a fair price is what we're going for at El Pueblo Carlsbad, especially for family visits. See you all again soon!",
       "Five stars means a lot to us, thanks for taking the time! Hope to see you again soon at the Carlsbad location.",
       "Glad that burrito hit the mark, Brandon! We load it up fresh every morning, and it's served all day if you're craving it for lunch or dinner too. Next time you're in Carlsbad, swing by again and let us know what you think of the rest of the menu.",
-      "Glad you found good value and a clean space at our Carlsbad location! If you haven't tried it yet, the carne asada burrito is worth adding to your next order. Thanks for the five stars!"
+      "Glad you found good value and a clean space at our Carlsbad location! If you haven't tried it yet, the carne asada burrito is worth adding to your next order. Thanks for the five stars!",
+      "That kind of enthusiasm makes our day, Jamie! Our famous fish tacos get a lot of love, and it's great to hear they hit the spot for you. Come back and see the Carlsbad team again soon!",
+      "Five stars with no notes, we'll happily take it! Thanks for stopping by our Carlsbad spot, hope to see you again soon."
     ],
     "del-mar": [
       "Sorry to hear your order didn't come together the way it should have, Joanne. This isn't the experience we want anyone leaving Del Mar with, and we'd like to look into it further. Please reach out to us directly when you have a moment so we can make this right.",
@@ -32271,18 +32281,18 @@
   "locPhrase": {
     "carlsbad": {
       "recent": [
-        6,
-        5,
         1,
-        4
+        4,
+        3,
+        7
       ]
     },
     "del-mar": {
       "recent": [
-        2,
         7,
         1,
-        5
+        5,
+        4
       ]
     },
     "la-jolla": {
