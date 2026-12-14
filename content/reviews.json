@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-13T17:06:00.799Z",
+  "fetched_at": "2026-12-14T17:07:37.841Z",
   "locations": {
     "cardiff-by-the-sea": {
       "placeId": "ChIJ-83jugsN3IARsMJat5-cv6c",
       "name": "El Pueblo Mexican Food - Cardiff",
       "rating": 4.7,
-      "total": 2066,
+      "total": 2071,
       "googleUrl": "https://maps.google.com/?cid=12087552134675612336&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
         {
@@ -32,7 +32,7 @@
           "authorUrl": "https://www.google.com/maps/contrib/105542369386060597238/reviews",
           "rating": 5,
           "text": "I can’t believe you can still find fish tacos for just $1.39 each in California!\n\nNot only are they affordable, but they’re also absolutely delicious. The ingredients are fresh, the fish is perfectly seasoned, and every bite is packed with flavor. The tacos taste authentic, and the quality easily exceeds the price.\n\nThe food comes out quickly, the service is efficient, and the value is simply unbeatable. If you’re looking for great tacos without breaking the bank, this place is definitely worth a visit!",
-          "relativeTime": "5 months ago",
+          "relativeTime": "6 months ago",
           "publishTime": "2026-06-17T02:18:40.600074380Z"
         },
         {
@@ -180,6 +180,15 @@
           "publishTime": "2026-10-21T03:54:12.719019524Z"
         },
         {
+          "author": "Elina",
+          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjWYi9NwSWZwPO00BCyrEetR87cW9oDr6g5L4VsEJ3leBlFBHWc=s128-c0x00000000-cc-rp-mo-ba4",
+          "authorUrl": "https://www.google.com/maps/contrib/110427912531972586821/reviews",
+          "rating": 5,
+          "text": "I love this place! The fish tacos are always a must-have every time I visit. They are absolutely delicious! The fish is perfectly crispy on the outside, tender on the inside, and full of flavor. The fresh cabbage, tomatoes, cilantro, and lime complement the fish perfectly. I also love the variety of homemade salsas, each adding its own unique flavor. The portions are generous, and everything always tastes fresh. Highly recommend this place, especially for the fish tacos! 🌮",
+          "relativeTime": "in the last week",
+          "publishTime": "2026-12-10T17:28:16.585767503Z"
+        },
+        {
           "author": "Angel S",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUME15IVMMX-6YUIZC_RxvsW2NV-cVUeWSDBMIbpLf8M0i2d93mOw=s128-c0x00000000-cc-rp-mo-ba4",
           "authorUrl": "https://www.google.com/maps/contrib/114719319375199364927/reviews",
@@ -198,15 +207,6 @@
           "publishTime": "2026-07-27T07:50:19.903480799Z"
         },
         {
-          "author": "Ana Fernandez",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjXWZ0ahvPCPoNQI0Ca0pp4VfWke2I1HjLvUt-kGg2sVaRwxr35y=s128-c0x00000000-cc-rp-mo-ba2",
-          "authorUrl": "https://www.google.com/maps/contrib/100657211732439835516/reviews",
-          "rating": 2,
-          "text": "Cool spot! Cool locals! I ordered a torta de carnitas (should’ve order what the local said; fish tacos). Pinche torta looked great but when I took a piece of the carnitas out estavan mas frias que mis nalgas. Totally ruined the vibes. Carnitas should NOT be cold or crunchyx they are not chicharones. Needs to be hot and juicy and tender. Once I brought it up to the server he took the torta BACK and prob threw it on the grill instead of warming the up so it came back smelling like burnt carnitas. 0/10 on the food. The locals tried to convinced me to come back and try the fish tacos… maybe next time… for sure no carnitas tho $15 to the trash. Still sad about this tbh. Todo lo demas was good.",
-          "relativeTime": "2 months ago",
-          "publishTime": "2026-10-03T13:23:22.373416433Z"
-        },
-        {
           "author": "גלדיס חלבלי",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVkWkgwYDSA-oQHM2RHWhCjEx-m0fCA5kqx1_r14nka0-LKbgT7uQ=s128-c0x00000000-cc-rp-mo-ba3",
           "authorUrl": "https://www.google.com/maps/contrib/116827617851935463637/reviews",
@@ -221,16 +221,25 @@
       "placeId": "ChIJGXfa1uAD3IARNzoEUqHtNNU",
       "name": "El Pueblo Mexican Food - La Jolla",
       "rating": 4.9,
-      "total": 1968,
+      "total": 1972,
       "googleUrl": "https://maps.google.com/?cid=15363165505989130807&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "reviews": [
+        {
+          "author": "Larry Chu",
+          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVLYQpjjHbESx_afowD3NhWECDgir71-M2c6PFUysAMTQBLK08P3Q=s128-c0x00000000-cc-rp-mo-ba4",
+          "authorUrl": "https://www.google.com/maps/contrib/101636777107395253103/reviews",
+          "rating": 5,
+          "text": "Clean, friendly staff and food was fresh and bursting with flavor. I was initially skeptical but won over by staff friendliness and the food quality. $1.39 fish taco well worth the bite.",
+          "relativeTime": "in the last week",
+          "publishTime": "2026-12-07T17:12:07.752738076Z"
+        },
         {
           "author": "Cris Rodriguez",
           "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUugbloRV7iP2b8WLxGPRmMlqc2B-kMnf_n_bynIiT33j3fKuv3sg=s128-c0x00000000-cc-rp-mo-ba4",
           "authorUrl": "https://www.google.com/maps/contrib/100652829309988026245/reviews",
           "rating": 5,
           "text": "Quick service, amazing food and chill atmosphere. Not to mention it’s across the bus stop and the $5drinks and affordable/fire fish tacos. 10/10 will come back. Honorable mention- the hot sauce bar 🔥🤘. Thank you.",
-          "relativeTime": "3 weeks ago",
+          "relativeTime": "4 weeks ago",
           "publishTime": "2026-11-16T04:41:15.654914198Z"
         },
         {
@@ -241,15 +250,6 @@
           "text": "Joshua and Carlos were very friendly hosts. The restaurant was super clean and inviting. They were playing some great music as well. Very delicious food, The chicken on the tacos was so tender and they a great deal on fish tacos. $1.39 WOW. If you stop by, dont miss out on their cheesecakes as well. DELICIOUS!!",
           "relativeTime": "3 months ago",
           "publishTime": "2026-08-17T23:30:44.016312318Z"
-        },
-        {
-          "author": "Destiny L.P",
-          "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVi66i5PxLOiBuuy29ijWOl6ptPu6iHQKRfqWRpXquwDZXDutR1nA=s128-c0x00000000-cc-rp-mo-ba3",
-          "authorUrl": "https://www.google.com/maps/contrib/113406679652904952569/reviews",
-          "rating": 5,
-          "text": "This place was so good!!! This is now one of my favorite Mexican food spots. I just moved out here to San Diego and I enjoyed going to La Jolla beach and then here for dinner. I ordered the Carne Asada Fries and they were a 10/10. They were amazing and mouth watering. Excellent customer service and nice atmosphere. I would personally like to thank whoever made my fries and let them know how well they did.",
-          "relativeTime": "2 months ago",
-          "publishTime": "2026-09-29T03:13:47.911923065Z"
         },
         {
           "author": "MT",
