@@ -32159,6 +32159,21 @@
       "at": "2026-12-13T16:10:35.935Z",
       "location": "carlsbad",
       "stars": 5
+    },
+    "AbFvOqnlsyQoDDLoDHB6cQqMeySzwvVlBUWG6rDa4AP78u00fu104ocGT0xLY9lyNpL2Z6-w03xS": {
+      "at": "2026-12-14T16:13:12.262Z",
+      "location": "la-jolla",
+      "stars": 5
+    },
+    "AbFvOqkZt5qXV1r8lEaq5x2UdNAfH1x6GFhq7YUGwLgKIC-oOrrwLo66CNQ2sSAsT1mueL6YLzdy": {
+      "at": "2026-12-14T16:13:14.522Z",
+      "location": "la-jolla",
+      "stars": 1
+    },
+    "AbFvOqnl5glF1cAJiISCRYttmpFFERMzwb02q_wXlV5-z1ULwHS0xAeB84PWpzBL-tDcUl58SHHPfw": {
+      "at": "2026-12-14T16:13:19.499Z",
+      "location": "la-jolla",
+      "stars": 5
     }
   },
   "notified": {
@@ -32189,7 +32204,7 @@
     "AbFvOqn-UOh8pdF7QPkdR8jKHwVmeGk1f6tyQ5YptKTl-LJovWXfTO-hu4w-cVSsmaPM4-qHs9eW0Q": "2026-11-22T16:09:56.403Z",
     "AbFvOqlKxBv7zofjZnCOv0CNyOictCqbNCA4fSkAMM8LtPLrf2Tkm0Y89e1_6yY9BQfsQpMfHRlT": "2026-12-10T16:12:34.427Z"
   },
-  "lastRun": "2026-12-13T16:11:29.616Z",
+  "lastRun": "2026-12-14T16:13:21.311Z",
   "suggest": {
     "carlsbad": {
       "recentDishes": [
@@ -32264,9 +32279,6 @@
       "Maile taking great care of you really made the visit, glad to hear it! We'll pass along the compliment to her at the Carmel Valley location. Thanks for the kind words and the five stars!"
     ],
     "la-jolla": [
-      "Michelle, so glad you enjoyed the food and noticed how clean we keep things! Our fish tacos tend to win people over fast, and it's great value for what you get. Next time you're in La Jolla, come say hi again.",
-      "Ian, glad you had such a great visit with us! It's always nice to hear the food and service both hit the mark. Come back and see us here in La Jolla again soon.",
-      "Madison, it's great to hear the food came out quickly and that Nony took such good care of you! We work hard to keep quality high without the wait at our La Jolla location. Thanks for the kind words, hope to see you again soon.",
       "Thanks for the rating, Romonique. We'd love to know more about your visit to our La Jolla spot so we can keep improving. Hope to see you again soon.",
       "Shelsy and Christina do take great care of everyone who walks in! We'll be sure to pass along the kind words to them here in La Jolla. Thanks for taking the time to share this.",
       "Glad the bathrooms left as good an impression as the food, Sophie! We take pride in keeping things clean at the La Jolla location, so this made our day. Hope to see you back again soon.",
@@ -32275,7 +32287,10 @@
       "Glad the fish taco won you over, Larry! It's a small bite that packs a lot of flavor, and we're happy the crew's friendliness sealed the deal too. Next time you're in La Jolla, come hungry for more.",
       "That excitement means a lot, Zak! We're getting things ready here in La Jolla and can't wait to welcome you in once the doors open. Swing by soon and get your first taste in person.",
       "Glad to hear it, especially from a neighbor right on Pearl St! Getting your order right every time is something our crew at El Pueblo La Jolla takes seriously, and it's great that the value stood out too. Thanks for the four stars, hope to see you back soon.",
-      "Good to hear, Michael! Our carne asada gets grilled fresh and it's nice to know it's hitting the mark. Next time you stop by the La Jolla location, give our famous fish tacos a try too — they're the dish most folks come back for."
+      "Good to hear, Michael! Our carne asada gets grilled fresh and it's nice to know it's hitting the mark. Next time you stop by the La Jolla location, give our famous fish tacos a try too — they're the dish most folks come back for.",
+      "Ha, we'll take that comparison, Giovanni! Our famous fish tacos get a lot of love for packing in that much flavor, and our La Jolla crew works hard to keep them that good. Glad they hit the spot for you.",
+      "Sorry to hear your visit didn't meet expectations, Bryan. This isn't the impression we want to leave, and we'd like to look into what happened. Please reach out to us directly so we can hear more and make this right.",
+      "Thanks for the five stars! We're glad you had a great experience here in La Jolla, and we hope to see you again soon."
     ]
   },
   "locPhrase": {
@@ -32289,18 +32304,18 @@
     },
     "del-mar": {
       "recent": [
-        7,
         1,
         5,
-        4
+        4,
+        6
       ]
     },
     "la-jolla": {
       "recent": [
-        5,
-        0,
-        2,
-        6
+        6,
+        4,
+        3,
+        0
       ]
     },
     "carmel-valley": {
