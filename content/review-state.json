@@ -32189,6 +32189,16 @@
       "at": "2026-12-15T16:13:24.594Z",
       "location": "la-jolla",
       "stars": 5
+    },
+    "AbFvOqkWkXe0Y0dE5EWHLvPb7-tcuAk80BKGEeRVg8at6gY3_ZJuSi9hPAbGTQHhslKQXY2gu2tEMA": {
+      "at": "2026-12-16T16:08:48.745Z",
+      "location": "la-jolla",
+      "stars": 5
+    },
+    "AbFvOqlcVY6M7IeDbUybx_DrfR0NptmlG34pkI-aPHtZMuElU3YswKv4SADt1CyjBympeEQW6hGo": {
+      "at": "2026-12-16T16:08:54.468Z",
+      "location": "la-jolla",
+      "stars": 5
     }
   },
   "notified": {
@@ -32219,7 +32229,7 @@
     "AbFvOqn-UOh8pdF7QPkdR8jKHwVmeGk1f6tyQ5YptKTl-LJovWXfTO-hu4w-cVSsmaPM4-qHs9eW0Q": "2026-11-22T16:09:56.403Z",
     "AbFvOqlKxBv7zofjZnCOv0CNyOictCqbNCA4fSkAMM8LtPLrf2Tkm0Y89e1_6yY9BQfsQpMfHRlT": "2026-12-10T16:12:34.427Z"
   },
-  "lastRun": "2026-12-15T16:13:26.374Z",
+  "lastRun": "2026-12-16T16:08:56.102Z",
   "suggest": {
     "carlsbad": {
       "recentDishes": [
@@ -32244,9 +32254,9 @@
     },
     "la-jolla": {
       "recentDishes": [
-        "the shrimp tacos",
         "chips and guacamole",
-        "the fish tacos"
+        "the fish tacos",
+        "the carne asada burrito"
       ]
     }
   },
@@ -32294,8 +32304,6 @@
       "Maile taking great care of you really made the visit, glad to hear it! We'll pass along the compliment to her at the Carmel Valley location. Thanks for the kind words and the five stars!"
     ],
     "la-jolla": [
-      "Shelsy and Christina do take great care of everyone who walks in! We'll be sure to pass along the kind words to them here in La Jolla. Thanks for taking the time to share this.",
-      "Glad the bathrooms left as good an impression as the food, Sophie! We take pride in keeping things clean at the La Jolla location, so this made our day. Hope to see you back again soon.",
       "Nony really does make visits special, and we're glad it showed! Thanks for sharing this about El Pueblo La Jolla, Samirah. Hope to see you back again soon.",
       "That carne asada quesadilla with guacamole is a great pick, and we're glad it hit the spot! Our La Jolla crew takes a lot of pride in making guests feel welcome, so hearing the manager stood out means a lot. Thanks so much for the kind words, Daniela — hope to see you back soon.",
       "Glad the fish taco won you over, Larry! It's a small bite that packs a lot of flavor, and we're happy the crew's friendliness sealed the deal too. Next time you're in La Jolla, come hungry for more.",
@@ -32305,7 +32313,9 @@
       "Ha, we'll take that comparison, Giovanni! Our famous fish tacos get a lot of love for packing in that much flavor, and our La Jolla crew works hard to keep them that good. Glad they hit the spot for you.",
       "Sorry to hear your visit didn't meet expectations, Bryan. This isn't the impression we want to leave, and we'd like to look into what happened. Please reach out to us directly so we can hear more and make this right.",
       "Thanks for the five stars! We're glad you had a great experience here in La Jolla, and we hope to see you again soon.",
-      "Five stars from you is great to see, Tom! Hope your next trip to El Pueblo La Jolla includes a stop by the salsa bar, and we hope to see you again soon."
+      "Five stars from you is great to see, Tom! Hope your next trip to El Pueblo La Jolla includes a stop by the salsa bar, and we hope to see you again soon.",
+      "That's awesome to hear, NeonNails! Those crispy fish tacos get a lot of love, and it's great knowing they made your day at our La Jolla spot. Thanks for the five stars, hope to see you back soon.",
+      "Glad you loved the cheesecake! Next time you're in La Jolla, give the carne asada burrito a try too, it's another one people rave about. Thanks for the five stars!"
     ]
   },
   "locPhrase": {
@@ -32319,18 +32329,18 @@
     },
     "del-mar": {
       "recent": [
-        5,
         4,
         6,
-        0
+        0,
+        2
       ]
     },
     "la-jolla": {
       "recent": [
-        4,
-        3,
         0,
-        2
+        2,
+        7,
+        5
       ]
     },
     "carmel-valley": {
