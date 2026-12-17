@@ -32229,7 +32229,7 @@
     "AbFvOqn-UOh8pdF7QPkdR8jKHwVmeGk1f6tyQ5YptKTl-LJovWXfTO-hu4w-cVSsmaPM4-qHs9eW0Q": "2026-11-22T16:09:56.403Z",
     "AbFvOqlKxBv7zofjZnCOv0CNyOictCqbNCA4fSkAMM8LtPLrf2Tkm0Y89e1_6yY9BQfsQpMfHRlT": "2026-12-10T16:12:34.427Z"
   },
-  "lastRun": "2026-12-16T16:08:56.102Z",
+  "lastRun": "2026-12-17T16:09:58.567Z",
   "suggest": {
     "carlsbad": {
       "recentDishes": [
@@ -32329,10 +32329,10 @@
     },
     "del-mar": {
       "recent": [
-        4,
         6,
         0,
-        2
+        2,
+        7
       ]
     },
     "la-jolla": {
